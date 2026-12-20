@@ -47,3 +47,10 @@ _KB/
 ```
 bash ~/Projects/_KB/setup/install.sh
 ```
+
+## Backup
+
+`setup/tools/backup.sh` commits and pushes the KB to the private repo `git@github.com:anant-jain-val195/work-kb.git`.
+Cron runs it every day at 19:00 (`crontab -l`); output goes to `activity/backup.log`.
+On a new machine, after `install.sh`, add the cron line:
+`0 19 * * * $HOME/Projects/_KB/setup/tools/backup.sh >> $HOME/Projects/_KB/activity/backup.log 2>&1`

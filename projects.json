@@ -1,0 +1,12 @@
+{
+  "_comment": "Maps a folder under ~/Projects to a KB project slug. Used by setup/hooks/activity.py. Add a line when a new project starts.",
+  "folders": {
+    "Jolieden_Salon": "jolieden-salon",
+    "_KB": "kb-admin"
+  },
+  "names": {
+    "jolieden-salon": "Jolieden Salon",
+    "bench": "Bench",
+    "kb-admin": "Bench"
+  }
+}

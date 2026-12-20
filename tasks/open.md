@@ -9,5 +9,5 @@ Live plan status: `~/Projects/Jolieden_Salon/Tasks/README.md` ("Open now").
 
 ## Bench
 
-- [ ] Finish KB setup: run `setup/install.sh`, then use /log and /eod for one week (added 2026-12-20)
+- [ ] Finish KB setup: use /log and /eod for one week (install.sh already run) (added 2026-12-20)
 - [ ] Continue Valere COE_Tech docs one by one from VAL-COE-01: short summary of each, implement where needed (added 2026-12-20)

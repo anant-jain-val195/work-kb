@@ -126,6 +126,24 @@ Write to the KB when something durable happens in a session:
 Do not log trivia: single questions, lookups, small code explanations, or anything already in the project's
 own `Tasks/` plan file. When you write to the KB, say so in one short line at the end of your reply.
 
+## Housekeeping after every task (strict, mandatory)
+
+After every task or conversation that changed anything or produced a decision, finish the housekeeping before the
+final reply. It is part of "done", not a follow-up, and Anant should never have to ask for it.
+
+1. **Task and plan files:** tick finished checkpoints, update the `Status:` line, move closed plans to the project's
+   `closed/` folder, and update any index or parent file that lists them (for example `Tasks/README.md`).
+2. **Documents:** create or update whatever the work needs: plan or task file, API or frontend doc, `TESTING.md`,
+   README, the project `CLAUDE.md` if a convention or state changed. Do not leave stale docs behind.
+3. **KB:** apply the Auto-capture rules: worklog line, new to-dos or reminders, decisions.
+4. **Memory:** save durable facts, preferences and corrections; update or delete a memory that turned out wrong.
+5. **Follow-ups:** put anything still open in `~/Projects/_KB/tasks/open.md` (or `inbox.md` if it needs Anant) and
+   list it in the final reply.
+6. **Report:** end the reply with a "Housekeeping" line saying what was updated, or "Housekeeping: nothing needed".
+
+Limits: this never relaxes COE-06. Anything that reaches other people (Monday edits, email or chat, pushing, PRs)
+is prepared and offered, not done. Skip trivial Q&A that changed nothing.
+
 ## Commands available everywhere
 
 `/today`, `/log`, `/eod`, `/timesheet`, `/recall`, `/task` (skills in `~/.claude/skills/`).

@@ -25,6 +25,12 @@ Live plan status: `~/Projects/Jolieden_Salon/Tasks/README.md` ("Open now").
 
 - [ ] Reply to the client's question on second-business support and the setup checklist (added 2026-12-25) -> ~/Projects/Jolieden_Salon/Tasks/platform/open/2026-12-25-second-business-setup-scoping.md
 
+- [ ] Send PM the verified Kiosk Figma answers (client questions on add-ons, reception reset, request buttons/language, phone masking; design fixes on tip, custom tip, tax, error screens) (added 2026-12-25)
+- [ ] Kiosk: approve the API plan (D3 agreed; D1, D2 and the QR payment page open) and send the 20 client questions (they replace the 25 Dec list) (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
+- [ ] Floor management comes before the kiosk: ask PM to add the 6 new BE tickets (plus 1 FE), then put the IDs in section 9 of the kiosk plan (added 2026-12-28) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
+- [ ] Admin Roles: the client's document lets an owner edit every group except Admin, but our built-in roles (Front Desk, Manager...) can't be edited per organization, only copied to a custom role; plan it in the admin session (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Docs/Roles-and-Permissions.pdf
+- [ ] Bug on dev: changing the tip or discount after a checkout payment/QR has started still charges the old amount; fix planned in the kiosk plan CP6, tell the admin session (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
+
 ## Bench
 
 - [ ] Finish KB setup: use /log and /eod for one week (install.sh already run) (added 2026-12-20)

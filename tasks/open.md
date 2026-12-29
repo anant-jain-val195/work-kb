@@ -30,6 +30,11 @@ Live plan status: `~/Projects/Jolieden_Salon/Tasks/README.md` ("Open now").
 - [ ] Floor management comes before the kiosk: ask PM to add the 6 new BE tickets (plus 1 FE), then put the IDs in section 9 of the kiosk plan (added 2026-12-28) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
 - [ ] Admin Roles: the client's document lets an owner edit every group except Admin, but our built-in roles (Front Desk, Manager...) can't be edited per organization, only copied to a custom role; plan it in the admin session (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Docs/Roles-and-Permissions.pdf
 - [ ] Bug on dev: changing the tip or discount after a checkout payment/QR has started still charges the old amount; fix planned in the kiosk plan CP6, tell the admin session (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
+- [ ] Reports backend fixes found while writing the frontend guide: (1) Sales, Daily Summary, Payroll, Net Revenue and the payments date filter cut days in UTC, not salon time; (2) return rates are always 0 on Day/Week, the Figma shows a value, needs a rule; (3) avatar_url returns raw s3: keys (added 2026-12-29) -> ~/Projects/Jolieden_Salon/Tasks/admin-web/docs/23-reports-complete-integration.md (section 11.1)
+- [ ] Ask the designer about Reports: Forecast frame repeats Clients blocks, Month/Year chart grouping, forecast range on Saturday, week starts Sunday or Monday, "50% fee policy" text (added 2026-12-29)
+- [ ] Register: cash checkouts and cash refunds never reach the cash drawer, so "Cash Sales" stays 0 and Expected In Drawer is wrong; the client's rule says they update automatically. Decide what happens with no open drawer, then build [13729012281] (added 2026-12-29)
+- [ ] Co-stylist: removing an assistant does not give the commission share back to the primary stylist (100% → 70% stays 70%) [13729012278] (added 2026-12-29)
+- [ ] A cancelled booking's cash deposit refund stays pending for ever: the desk needs a way to mark it handed back (added 2026-12-29)
 
 ## Bench
 

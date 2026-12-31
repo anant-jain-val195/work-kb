@@ -7,6 +7,8 @@ Format: `- [ ] <task> [<ticket>] (due YYYY-MM-DD) (added YYYY-MM-DD) -> <plan li
 
 Live plan status: `~/Projects/Jolieden_Salon/Tasks/README.md` ("Open now").
 
+- [ ] Tell the security team: the Valere global Git hook runs a repo's own script on `git clone` (confirmed with a harmless test 2026-12-30), so cloning an untrusted repo can run code; also the commit scan fails on old false positives in the whole folder (added 2026-12-30)
+
 - [ ] Ask client the 2 Jolieden meeting questions (slot view for new appointment: me; waitlist creation: Raj sir), then note answers in the questions file (due 2026-12-21) (added 2026-12-21) -> ~/Projects/Jolieden_Salon/Docs/Client Meeting Questions 2026-12-21.md
 
 - [ ] Front Desk is on hold until the client answers the walk-in and waitlist questions (walk-in start time/stylist/no-free-time/deposit; waitlist offer order, accept window, fallback, Book deposit, Add button). Add them to the questions file before the call (added 2026-12-21) -> ~/Projects/Jolieden_Salon/Tasks/admin-web/docs/11-front-desk-and-new-appointment-figma-sync.md (section 11)
@@ -27,13 +29,16 @@ Live plan status: `~/Projects/Jolieden_Salon/Tasks/README.md` ("Open now").
 
 - [ ] Send PM the verified Kiosk Figma answers (client questions on add-ons, reception reset, request buttons/language, phone masking; design fixes on tip, custom tip, tax, error screens) (added 2026-12-25)
 - [ ] Kiosk: approve the API plan (D3 agreed; D1, D2 and the QR payment page open) and send the 20 client questions (they replace the 25 Dec list) (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
-- [ ] Floor management comes before the kiosk: ask PM to add the 6 new BE tickets (plus 1 FE), then put the IDs in section 9 of the kiosk plan (added 2026-12-28) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
+- [ ] Floor Map backend is committed on local `feature/floor-map` (not pushed): review, merge `dev`, push, open the PR to `dev`, confirm the defaults with the client [13891369926, 13891396960, 13891369328, 13891369281, 13891396926, 13891397026] (added 2026-12-30) -> ~/Projects/Jolieden_Salon/Tasks/admin-web/open/2026-12-30-floor-map.md
+- [ ] Floor management comes before the kiosk: send PM the final list of 2026-12-30 (6 new BE tickets, update 13876612903, FE tickets for the new screens; replaces the 2026-12-28 drafts), send the designer the 14 screens, then put the IDs in section 9 of the kiosk plan (added 2026-12-28) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
 - [ ] Admin Roles: the client's document lets an owner edit every group except Admin, but our built-in roles (Front Desk, Manager...) can't be edited per organization, only copied to a custom role; plan it in the admin session (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Docs/Roles-and-Permissions.pdf
 - [ ] Bug on dev: changing the tip or discount after a checkout payment/QR has started still charges the old amount; fix planned in the kiosk plan CP6, tell the admin session (added 2026-12-27) -> ~/Projects/Jolieden_Salon/Tasks/kiosk/open/2026-12-27-kiosk-app-apis-plan.md
 - [ ] Reports backend fixes found while writing the frontend guide: (1) Sales, Daily Summary, Payroll, Net Revenue and the payments date filter cut days in UTC, not salon time; (2) return rates are always 0 on Day/Week, the Figma shows a value, needs a rule; (3) avatar_url returns raw s3: keys (added 2026-12-29) -> ~/Projects/Jolieden_Salon/Tasks/admin-web/docs/23-reports-complete-integration.md (section 11.1)
 - [ ] Ask the designer about Reports: Forecast frame repeats Clients blocks, Month/Year chart grouping, forecast range on Saturday, week starts Sunday or Monday, "50% fee policy" text (added 2026-12-29)
-- [ ] Register: cash checkouts and cash refunds never reach the cash drawer, so "Cash Sales" stays 0 and Expected In Drawer is wrong; the client's rule says they update automatically. Decide what happens with no open drawer, then build [13729012281] (added 2026-12-29)
-- [ ] Co-stylist: removing an assistant does not give the commission share back to the primary stylist (100% → 70% stays 70%) [13729012278] (added 2026-12-29)
+- [x] Register: cash checkouts and cash refunds reach the cash drawer automatically [13729012281] (added 2026-12-29) (done 2026-12-30, not on dev yet)
+- [x] Co-stylist: removing an assistant gives the commission share back to the primary stylist [13729012278] (added 2026-12-29) (done 2026-12-30, not on dev yet)
+- [ ] Get PR #139 (all five tickets, to `dev`) reviewed and merged, then ask PM to move the tickets to Dev Done [13729012281, 13851360015, 13729012278] (added 2026-12-30) -> ~/Projects/Jolieden_Salon/Tasks/admin-web/open/2026-12-29-finish-sprint6-tickets.md
+- [ ] After the merge: pay one waitlist deposit link with a Stripe test card on dev, and check PUBLIC_WEB_BASE_URL is set there so the client returns to the offer page [13851360015] (added 2026-12-30)
 - [ ] A cancelled booking's cash deposit refund stays pending for ever: the desk needs a way to mark it handed back (added 2026-12-29)
 
 ## Bench

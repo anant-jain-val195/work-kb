@@ -14,3 +14,5 @@
 - 2026-12-25 (Anant): Clients currently check in only via the front desk, not on the kiosk (the backend's QR check-in stays built but unused by the kiosk).
 - 2026-12-27: Admin and Kiosk are built in parallel by two Claude sessions: kiosk in git worktree `backend-kiosk/` (from origin/dev), one shared Postgres/Redis, migrations admin 0167-0179 and kiosk 0180+, board `Tasks/parallel-sessions.md`.
 - 2026-12-27 (Anant): Front desk can assign stylists to chairs (new `stations.assign`), and permissions must be configurable per organization, following the client's `Docs/Roles-and-Permissions.pdf`. The kiosk QR carries a link to pay by Stripe; hosted Stripe page or our own page is still open.
+- 2026-12-30 (client): Chair assignment is Option A: each stylist has an assigned chair (set on the Floor Map); at check-in the client goes to their stylist's chair automatically and the front desk can change it.
+- 2026-12-30 (Anant): Floor Map has no Front/Back sections. Chairs are one grid ordered by chair number, even though the Figma draws sections.
